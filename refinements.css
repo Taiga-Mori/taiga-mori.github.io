@@ -16,6 +16,7 @@
 .venue{color:#426367;font-size:.9rem}
 .photo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
 .photo-gallery figure{margin:0}
+.photo-section{margin:2rem 0}
 .photo-gallery img{display:block;width:100%;height:auto;border-radius:.75rem}
 .career-list{display:grid;grid-template-columns:max-content 1fr;gap:.85rem 1.35rem}
 .career-list dt{color:#09685f;font-weight:700;font-variant-numeric:tabular-nums}
