@@ -14,3 +14,7 @@
 .author-role{padding:.02rem .45rem;border-radius:.35rem;background:#edf1f4;color:#354e5e}
 .author-role.lead{background:#dbf0e9;color:#07594c;font-weight:700}
 .venue{color:#426367;font-size:.9rem}
+.career-list{display:grid;grid-template-columns:max-content 1fr;gap:.85rem 1.35rem}
+.career-list dt{color:#09685f;font-weight:700;font-variant-numeric:tabular-nums}
+.career-list dd{margin:0}
+@media(max-width:520px){.career-list{grid-template-columns:1fr;gap:.15rem}.career-list dd{margin-bottom:.8rem}}
