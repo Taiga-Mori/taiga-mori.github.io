@@ -22,3 +22,4 @@
 .career-list dt{color:#09685f;font-weight:700;font-variant-numeric:tabular-nums}
 .career-list dd{margin:0}
 @media(max-width:520px){.career-list{grid-template-columns:1fr;gap:.15rem}.career-list dd{margin-bottom:.8rem}}
+.pub-doi{color:#426367;font-size:.85rem}
